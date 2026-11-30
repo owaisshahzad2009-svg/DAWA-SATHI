@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family:
+      'Plus Jakarta Sans',
+      'Noto Sans Devanagari',
+      'Noto Sans Bengali',
+      'Noto Sans Tamil',
+      'Noto Sans Telugu',
+      'Noto Sans Kannada',
+      'Noto Sans Malayalam',
+      system-ui,
+      sans-serif;
+    background:
+      radial-gradient(circle at 8% 0%, rgba(20, 184, 166, 0.12), transparent 42%),
+      radial-gradient(circle at 92% 6%, rgba(249, 115, 22, 0.10), transparent 40%),
+      radial-gradient(circle at 75% 88%, rgba(79, 70, 229, 0.08), transparent 44%),
+      #F9FAF7;
+    color: #111827;
+  }
+
+  .font-num {
+    font-family: 'DM Sans', 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .card-surface {
+    background-color: rgba(255, 255, 255, 0.94);
+    border: 1px solid #DFEAE6;
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.95) inset,
+      0 4px 12px -4px rgba(15, 118, 110, 0.06),
+      0 14px 32px -16px rgba(17, 24, 39, 0.1);
+  }
+
+  .chat-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+  .chat-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .chat-scroll::-webkit-scrollbar-thumb {
+    background: #A7D7CE;
+    border-radius: 9999px;
+  }
+  .chat-scroll::-webkit-scrollbar-thumb:hover {
+    background: #0D9488;
+  }
+}
+
+@keyframes mic-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+@keyframes voice-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-mic-ripple {
+  animation: mic-ripple 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-voice-bar {
+  animation: voice-bar 0.8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mic-ripple,
+  .animate-voice-bar,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+}

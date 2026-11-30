@@ -1,0 +1,6 @@
+  {
+    "name": "Dawa Saathi",
+    "description": "Voice-first medicine assistant for older Indian adults and family caregivers with prescription reading, spoken reminders, emergency alerts, and offline support across 7 languages.",
+    "requestFramePermissions": ["microphone", "camera"],
+    "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  }
